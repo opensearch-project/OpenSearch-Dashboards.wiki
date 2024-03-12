@@ -1,1 +1,1 @@
-Welcome to the OpenSearch-Dashboards wiki!
+You can find the latest developer docs here: https://opensearch-project.github.io/OpenSearch-Dashboards/
